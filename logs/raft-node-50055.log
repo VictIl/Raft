@@ -1,0 +1,792 @@
+Jan 17, 2025 1:46:37 PM raftAlgorithm.Node setLogger
+INFO: Logger initialized for Node ID: 5, Port: 50055
+Jan 17, 2025 1:46:38 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50051 as leader.
+Jan 17, 2025 1:46:38 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50051 as leader.
+Jan 17, 2025 1:46:38 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:38 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:39 PM grpc.RaftServiceImpl requestVote
+INFO: Responding to candidate 50052 for term 26: voteGranted=true
+Jan 17, 2025 1:46:39 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:39 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:39 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:39 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:39 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:39 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:39 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:39 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:40 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:40 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:40 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:40 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:40 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:40 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:40 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:41 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:41 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:41 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:41 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:41 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:41 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:42 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:42 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:42 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:42 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:42 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:42 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:42 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:43 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:43 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:43 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:43 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:43 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:43 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:43 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:44 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:44 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:44 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:44 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:44 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:44 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:45 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:45 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:45 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:45 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:45 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:45 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:45 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:46 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:46 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:46 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:46 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:46 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:46 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:46 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:47 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:47 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:47 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:47 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:47 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:47 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:48 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:48 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:48 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:48 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:48 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:48 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:48 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:49 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:49 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:49 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:49 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:49 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:49 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:49 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:50 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:50 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:50 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:50 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:50 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:50 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:51 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:51 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:51 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:51 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:51 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:51 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:51 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:52 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:52 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:52 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:52 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:52 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:52 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:52 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:53 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:53 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:53 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:53 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:53 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:53 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:54 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:54 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:54 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:54 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:54 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:54 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:54 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:55 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:55 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:55 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:55 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:55 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:55 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:55 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:56 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:56 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:56 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:56 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:56 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:56 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:57 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:57 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:57 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:57 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:57 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:57 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:57 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:58 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:58 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:58 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:58 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:58 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:58 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:58 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:59 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:59 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:59 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:59 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:59 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:46:59 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:00 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:00 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:00 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:00 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:00 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:00 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:00 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:01 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:01 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:01 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:01 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:01 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:01 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:01 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:02 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:02 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:02 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:02 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:02 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:02 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:03 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:03 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:03 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:03 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:03 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:03 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:03 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:04 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:04 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:04 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:04 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:04 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:04 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:04 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:05 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:05 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:05 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:05 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:05 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:05 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:06 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:06 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:06 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:06 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:06 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:06 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:06 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:07 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:07 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:07 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:07 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:07 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:07 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:07 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:08 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:08 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:08 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:08 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:08 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:08 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:09 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:09 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:09 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:09 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:09 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:09 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:09 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:10 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:10 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:10 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:10 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:10 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:10 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:10 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:11 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:11 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:11 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:11 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:11 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:11 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:12 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:12 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:12 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:12 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:12 PM grpc.RaftServiceImpl requestVote
+INFO: Responding to candidate 50054 for term 26: voteGranted=false
+Jan 17, 2025 1:47:12 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:12 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:12 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:13 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:13 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:13 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:13 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:13 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:13 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:13 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:14 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:14 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:14 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:14 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:14 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:14 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:15 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:15 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:15 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:15 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:15 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:15 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:15 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:16 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:16 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:16 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:16 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:16 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:16 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:16 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:17 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:17 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:17 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:17 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:17 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:17 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:18 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:18 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:18 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:18 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:18 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:18 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:18 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:19 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:19 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:19 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:19 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:19 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:19 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:19 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:20 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:20 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:20 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:20 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:20 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:20 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:21 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:21 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:21 PM raftAlgorithm.Node setCurrentLeader
+INFO: 5 recognizes 50052 as leader.
+Jan 17, 2025 1:47:21 PM grpc.RaftServiceImpl requestVote
+INFO: Responding to candidate 50054 for term 27: voteGranted=false
+Jan 17, 2025 1:47:21 PM grpc.RaftServiceImpl requestVote
+INFO: Responding to candidate 50053 for term 27: voteGranted=false
+Jan 17, 2025 1:47:22 PM raftAlgorithm.Node lambda$startElection$0
+WARNING: 50055 election timeout expired. Starting a new election...
+Jan 17, 2025 1:47:22 PM raftAlgorithm.Node setState
+INFO: Node 50055 transitioned to LEADER state
+Jan 17, 2025 1:47:22 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:22 PM raftAlgorithm.Node setState
+INFO: Node 50055 transitioned to LEADER state
+Jan 17, 2025 1:47:22 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:22 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:22 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:22 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:22 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:23 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:23 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:23 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:23 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:23 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:23 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:23 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:24 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:24 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:24 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:24 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:24 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:24 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:25 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:25 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:25 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:25 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:25 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:25 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:25 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:26 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:26 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:26 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:26 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:26 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:26 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:26 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:27 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:27 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:27 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:27 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:27 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:27 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:28 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:28 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:28 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:28 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:28 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:28 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:28 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:29 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:29 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:29 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:29 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:29 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:29 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:29 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:30 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:30 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:30 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:30 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:30 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:30 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:31 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:31 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:31 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:31 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:31 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:31 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:31 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:32 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:32 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:32 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:32 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:32 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:32 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:32 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:33 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:33 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:33 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:33 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:33 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:33 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:34 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:34 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:34 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:34 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:34 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:34 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:34 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:35 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:35 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:35 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:35 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:35 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:35 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:35 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:36 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:36 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:36 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:36 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:36 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:36 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052
+Jan 17, 2025 1:47:37 PM grpc.RaftClient sendAppendEntries
+SEVERE: Failed to send AppendEntries to localhost:50052

@@ -1,0 +1,83 @@
+syntax = "proto3";
+
+package raft;
+
+option java_package = "raft";
+option java_outer_classname = "RaftProto";
+
+
+service RaftService {
+  rpc AppendEntries(AppendEntriesRequest) returns (AppendEntriesResponse);
+
+  // RPC for requesting votes during elections
+  rpc RequestVote(RequestVoteRequest) returns (RequestVoteResponse);
+  rpc UpdatePeers(UpdatePeersRequest) returns (UpdatePeersResponse);
+  rpc Join(JoinRequest) returns (JoinResponse);
+}
+
+// Messages for AppendEntries
+message AppendEntriesRequest {
+  int32 term = 1;
+  string leaderId = 2;
+  int32 prevLogIndex = 3;
+  int32 prevLogTerm = 4;
+  repeated LogEntry entries = 5;
+  int32 leaderCommit = 6;
+
+  // Added fields for delay propagation
+  optional int32 communicationDelay = 7;
+  optional int32 electionTimeoutMin = 8;
+  optional int32 electionTimeoutMax = 9;
+  optional int32 heartbeatInterval = 10;
+}
+
+
+message AppendEntriesResponse {
+  bool success = 1;
+  int32 term = 2;
+}
+
+// Messages for RequestVote
+message RequestVoteRequest {
+  int32 term = 1;
+  string candidateId = 2;          // Candidate requesting the vote
+  int32 lastLogIndex = 3;          // Index of candidate's last log entry
+  int32 lastLogTerm = 4;           // Term of candidate's last log entry
+}
+
+message RequestVoteResponse {
+  bool voteGranted = 1;
+  int32 term = 2;
+}
+
+// A sample log entry
+message LogEntry {
+  int32 index = 1;
+  int32 term = 2;
+  string command = 3;
+}
+
+message UpdatePeersRequest {
+  repeated string peers = 1;
+}
+
+message UpdatePeersResponse {
+  bool success = 1;
+}
+
+
+
+message JoinRequest {
+  string address = 1; // address of the joining node
+}
+
+message JoinResponse {
+  bool success = 1;
+  repeated string peers = 2; // updated list of peers
+
+  // Delay-related settings
+  optional int32 delayInMs = 3;
+  optional int32 electionTimeoutMin = 4;
+  optional int32 electionTimeoutMax = 5;
+  optional int32 heartbeatInterval = 6;
+}

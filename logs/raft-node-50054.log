@@ -1,0 +1,1160 @@
+Jan 17, 2025 1:46:34 PM raftAlgorithm.Node setLogger
+INFO: Logger initialized for Node ID: 4, Port: 50054
+Jan 17, 2025 1:46:34 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:46:34 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:46:35 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:46:35 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:46:35 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:46:35 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:46:35 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:46:35 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:46:35 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:46:36 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:46:36 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:46:36 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:46:36 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:46:36 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:46:36 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:46:36 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:46:37 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:46:37 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:46:37 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:46:37 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:46:37 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:46:37 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:46:38 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:46:38 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:46:38 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:46:38 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:46:38 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:46:38 PM grpc.RaftServiceImpl requestVote
+INFO: Responding to candidate 50055 for term 25: voteGranted=false
+Jan 17, 2025 1:46:38 PM grpc.RaftServiceImpl requestVote
+INFO: Responding to candidate 50052 for term 26: voteGranted=true
+Jan 17, 2025 1:46:38 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:39 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:39 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:39 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:39 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:39 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:39 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:39 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:39 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:40 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:40 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:40 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:40 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:40 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:40 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:40 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:41 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:41 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:41 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:41 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:41 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:41 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:42 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:42 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:42 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:42 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:42 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:42 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:42 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:43 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:43 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:43 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:43 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:43 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:43 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:43 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:44 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:44 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:44 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:44 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:44 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:44 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:45 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:45 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:45 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:45 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:45 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:45 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:45 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:46 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:46 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:46 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:46 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:46 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:46 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:46 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:47 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:47 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:47 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:47 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:47 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:47 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:48 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:48 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:48 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:48 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:48 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:48 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:48 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:49 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:49 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:49 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:49 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:49 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:49 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:49 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:50 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:50 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:50 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:50 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:50 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:50 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:51 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:51 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:51 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:51 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:51 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:51 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:51 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:52 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:52 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:52 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:52 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:52 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:52 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:46:52 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:10 PM raftAlgorithm.Node setLogger
+INFO: Logger initialized for Node ID: 4, Port: 50054
+Jan 17, 2025 1:47:12 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:12 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:12 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:12 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:12 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:12 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:12 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:13 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:13 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:13 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:13 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:13 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:13 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:13 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:14 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:14 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:14 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:14 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:14 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:14 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:15 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:15 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:15 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:15 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:15 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:15 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:15 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:16 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:16 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:16 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:16 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:16 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:16 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:16 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:17 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:17 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:17 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:17 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:17 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:17 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:18 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:18 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:18 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:18 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:18 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:18 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:18 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:19 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:19 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:19 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:19 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:19 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:19 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:19 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:20 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:20 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:20 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:20 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:20 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:20 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:21 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:21 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:21 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50052 as leader.
+Jan 17, 2025 1:47:21 PM grpc.RaftServiceImpl requestVote
+INFO: Responding to candidate 50055 for term 27: voteGranted=false
+Jan 17, 2025 1:47:21 PM grpc.RaftServiceImpl requestVote
+INFO: Responding to candidate 50053 for term 27: voteGranted=false
+Jan 17, 2025 1:47:22 PM grpc.RaftServiceImpl requestVote
+INFO: Responding to candidate 50055 for term 28: voteGranted=true
+Jan 17, 2025 1:47:22 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:22 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:22 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:22 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:22 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:22 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:23 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:23 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:23 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:23 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:23 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:23 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:23 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:24 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:24 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:24 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:24 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:24 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:24 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:25 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:25 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:25 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:25 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:25 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:25 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:25 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:26 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:26 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:26 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:26 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:26 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:26 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:26 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:27 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:27 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:27 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:27 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:27 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:27 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:28 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:28 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:28 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:28 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:28 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:28 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:28 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:29 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:29 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:29 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:29 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:29 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:29 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:29 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:30 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:30 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:30 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:30 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:30 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:30 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:31 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:31 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:31 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:31 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:31 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:31 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:31 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:32 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:32 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:32 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:32 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:32 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:32 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:32 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:33 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:33 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:33 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:33 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:33 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:33 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:34 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:34 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:34 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:34 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:34 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:34 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:34 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:35 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:35 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:35 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:35 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:35 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:35 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:35 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:36 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:36 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:36 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:36 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:36 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:36 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:37 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50055 as leader.
+Jan 17, 2025 1:47:37 PM grpc.RaftServiceImpl requestVote
+INFO: Responding to candidate 50053 for term 29: voteGranted=false
+Jan 17, 2025 1:47:37 PM grpc.RaftServiceImpl requestVote
+INFO: Responding to candidate 50051 for term 30: voteGranted=true
+Jan 17, 2025 1:47:37 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:38 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:38 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:38 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:38 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:38 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:38 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:38 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:39 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:39 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:39 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:39 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:39 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:39 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:40 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:40 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:40 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:40 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:40 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:40 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:40 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:41 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:41 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:41 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:41 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:41 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:41 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:41 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:42 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:42 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:42 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:42 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:42 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:42 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:43 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:43 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:43 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:43 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:43 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:43 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:43 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:44 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:44 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:44 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:44 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:44 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:44 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:44 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:45 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:45 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:45 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:45 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:45 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:45 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:46 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:46 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:46 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:46 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:46 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:46 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:46 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:47 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:47 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:47 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:47 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:47 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:47 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:47 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:48 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:48 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:48 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:48 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:48 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:48 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:49 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:49 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:49 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:49 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:49 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:49 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:49 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:50 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:50 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:50 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:50 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:50 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:50 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:50 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:51 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:51 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:51 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:51 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:51 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:51 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:52 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:52 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:52 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:52 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:52 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:52 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:52 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:53 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:53 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:53 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:53 PM grpc.RaftServiceImpl requestVote
+INFO: Responding to candidate 50052 for term 30: voteGranted=false
+Jan 17, 2025 1:47:53 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:53 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:53 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:53 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:54 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:54 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:54 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:54 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:54 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:54 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:55 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:55 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:55 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:55 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:55 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:55 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:55 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:56 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:56 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:56 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:56 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:56 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:56 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:56 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:57 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:57 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:57 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:57 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:57 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:57 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:58 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:58 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:58 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:58 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:58 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:58 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:58 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:59 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:59 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:59 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:59 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:59 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:59 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:47:59 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:00 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:00 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:00 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:00 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:00 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:00 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:01 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:01 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:01 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:01 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:01 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:01 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:01 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:02 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:02 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:02 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:02 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:02 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:02 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:02 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:03 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:03 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:03 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:03 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:03 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:03 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:04 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:04 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:04 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:04 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:04 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:04 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:04 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:05 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:05 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:05 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:05 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:05 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:05 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:05 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:06 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:06 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:06 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:06 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:06 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:06 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:07 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:07 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:07 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:07 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:07 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:07 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:07 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:08 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:08 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:08 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:08 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:08 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:08 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:08 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:09 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:09 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:09 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:09 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:09 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:09 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:10 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:10 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:10 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:10 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:10 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:10 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:10 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:11 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:11 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:11 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:11 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:11 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:11 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:11 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:12 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:12 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:12 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:12 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:12 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:12 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:13 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:13 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:13 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:13 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:13 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:13 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:13 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:14 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:14 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:14 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:14 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:14 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:14 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:14 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:15 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:15 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:15 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:15 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:15 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:15 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:16 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:16 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:16 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:16 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:16 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:16 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:16 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:17 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:17 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:17 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:17 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:17 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:17 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:17 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:18 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:18 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:18 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:18 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:18 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:18 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:19 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:19 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:19 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:19 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:19 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:19 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:19 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:20 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:20 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
+Jan 17, 2025 1:48:20 PM raftAlgorithm.Node setCurrentLeader
+INFO: 4 recognizes 50051 as leader.
